@@ -1,6 +1,13 @@
 # Camera
 vendor.camera.                     u:object_r:vendor_camera_prop:s0
 persist.camera.                    u:object_r:vendor_camera_prop:s0
+persist.vendor.camera.mi.module.   u:object_r:vendor_camera_prop:s0
+persist.vendor.camera              u:object_r:vendor_camera_prop:s0
+persist.vendor.low.cutoff          u:object_r:vendor_camera_prop:s0
+persist.vendor.aiie_capture_dump.  u:object_r:vendor_camera_prop:s0
+persist.vendor.aiie_capture_log.   u:object_r:vendor_camera_prop:s0
+#persist.vednor.camera              u:object_r:vendor_camera_prop:s0
+#persist.vednor.camera.             u:object_r:vendor_camera_prop:s0
 
 # Fingerprint
 persist.vendor.fingerprint.        u:object_r:vendor_fp_prop:s0
@@ -23,3 +30,6 @@ persist.vendor.cnss-daemon.        u:object_r:vendor_wcnss_service_prop:s0
 
 # Xiaomi thermal daemon
 vendor.sys.thermal.                u:object_r:vendor_thermal_normal_prop:s0
+
+#tas.smartpa.debug.                 u:object_r:vendor_debug_prop:s0
+

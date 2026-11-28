@@ -41,7 +41,7 @@
     <bool name="config_wifi_softap_ieee80211ac_supported" translatable="false">true</bool>
 
     <!-- Wifi driver supports 6GHz band for softap when chip support 6GHz -->
-    <bool name="config_wifiSoftap6ghzSupported" translatable="false">true</bool>
+    <bool name="config_wifiSoftap6ghzSupported" translatable="false">false</bool>
 
     <!-- Indicates that connected MAC randomization is supported on this device -->
     <bool name="config_wifi_connected_mac_randomization_supported" translatable="false">true</bool>
@@ -85,4 +85,6 @@
 
     <!-- Indicate the device support request channel on Wi-Fi Aware data-path. -->
     <bool name="config_wifiSupportChannelOnDataPath" translatable="false">true</bool>
+
+    <!-- bool name="config_wifiSaeUpgradeEnabled" translatable="false">false</bool -->
 </resources>

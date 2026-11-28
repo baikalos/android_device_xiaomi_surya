@@ -30,3 +30,8 @@ ro.recovery.ui.margin_height=48
 
 # WiFi
 wifi.interface=wlan0
+
+persist.vendor.camera.logInfoMask=false
+persist.vendor.camera.perflock.enable=0
+persist.vendor.camera.xiaomi.dirty.num=0
+
